@@ -100,7 +100,7 @@ catchdata$HAULCHECK<-as.numeric(names(FREQUENCY_SUM))[index]
 
 #Fig. 1: Cod catches on cold and warm years over bottom temperatures and time series of cold pool index
 #GAM of bottom temperature for mapping, choose year (e.g., 2003 and 1999)
-quartz(width=7,height=7)
+windows(width=7,height=7)
 par(mfrow=c(2,2),bg='white')
 
 years<-2003#choose 1999 of 2003
@@ -667,7 +667,7 @@ dev.off()
 subdata$cohort.loc<-ifelse(subdata$cohort.dist>=th.best,'2.East','1.West')
 gam23.7<-gam(LENGTH~as.factor(cohort.loc)+factor(SEX)+s(LON,LAT)+s(TEMP,k=3)+s(AGE,k=3)+s(T.AGE1,k=3)-1,data=subdata)
 summary(gam23.7)
-quartz()
+windows()
 plot(gam23.7,all.terms=T,scale=0,pages=1)
 #R-sq.(adj) =   0.89   Deviance explained = 98.8%
 #GCV = 2494.1  Scale est. = 2488.5    n = 16236
@@ -712,7 +712,7 @@ abline(v=th.best,lty=2)
 subdata$cohort.t<-ifelse(subdata$T.AGE1>=th.best,'Warm','Cold')
 gam23.8<-gam(LENGTH~as.factor(cohort.t)+factor(SEX)+s(LON,LAT)+s(TEMP,k=3)+s(AGE,k=3)+s(cohort.dist,k=3)-1,data=subdata)
 summary(gam23.8)
-quartz()
+windows()
 plot(gam23.8,all.terms=T,scale=0,pages=1)
 #R-sq.(adj) =  0.889   Deviance explained = 98.8%
 #GCV = 2521.8  Scale est. = 2516.1    n = 16236

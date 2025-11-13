@@ -1,0 +1,17 @@
+# Archivos de salida/gráficos
+*.tiff
+*.tif
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Archivos temporales de R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

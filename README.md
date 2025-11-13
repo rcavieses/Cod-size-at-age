@@ -57,7 +57,16 @@ The script performs GAM (Generalized Additive Models) analyses and generates mul
 
 The script generates multiple figures (Fig1.tiff, Fig2.tif, etc.) showing the results of the spatial and temporal analyses of Pacific cod growth patterns.
 
+## Uso Académico
+
+Este código ha sido actualizado y adaptado para uso en actividades académicas del programa de **Ingeniería en Pesquerías** de la **Universidad Autónoma de Baja California Sur (UABCS)**. El proyecto sirve como material didáctico para el análisis de datos pesqueros utilizando modelos aditivos generalizados (GAM) y técnicas de análisis espacial.
+
+## Agradecimientos
+
+Agradecemos al autor original **lciannel** por desarrollar y compartir este código y los datos asociados. El trabajo original proporciona una base sólida para el análisis de patrones de crecimiento del bacalao del Pacífico en el Mar de Bering. Esta versión adaptada mantiene la estructura y metodología del código original, con modificaciones para compatibilidad multiplataforma y uso educativo.
+
 ## Notes
 
 - Original code was developed for macOS; this version has been adapted for cross-platform compatibility
 - Graphics windows use `windows()` on Windows and `quartz()` on macOS
+- Updated version maintained for educational purposes at UABCS
